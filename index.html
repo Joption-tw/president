@@ -137,7 +137,7 @@ nav a[aria-current],nav a[aria-current]:hover{background:none;color:var(--btn);b
 <small><b>安裝時會自動裝最新版。</b><br>Windows 10／11，64 位元。只能用在電腦上，手機不行。<span id="dnote" hidden><br>下載準備中。</span></small></div></div>
 <div class="tabs" role="navigation" aria-label="下載的小頁籤"><a href="#install">安裝步驟</a><a href="#film">安裝影片和金鑰</a><a href="#api">API 怎麼申請</a></div>
 <div class="panel" id="install"><ol class="steps three">
-<li><b class="n">1</b><h3>先申請 API</h3><p>請你的統一期貨營業員幫你開通 API 下單，並跟營業員拿「API 登入帳號」。登入要用這個帳號，不一定是身分證號。</p></li>
+<li><b class="n">1</b><h3>先申請 API</h3><p>請你的統一期貨營業員幫你開通 API 下單。登入帳號是你的期貨帳號，共 11 碼（範例：80001234567），不是身分證號。</p></li>
 <li><b class="n">2</b><h3>安裝，順便辦好憑證</h3><p>按「下載安裝檔」，點兩下打開，再按「安裝」。跳出「已保護您的電腦」時，按「其他資訊」，再按「仍要執行」。</p><p style="margin-top:10px"><b>第一次登入時申請憑證：</b>先打電話給營業員或統一客服 (02)8172-4668，開通申請憑證的權限。再到登入畫面按「統一憑證e總管」，第一次按會從統一官網下載，下載好自動打開，照畫面申請、安裝。</p></li>
 <li><b class="n">3</b><h3>大功告成</h3><p>看到綠色打勾，就可以登入。第一次登入一定是模擬帳戶，單子不會送出去。看懂它怎麼下單，再考慮實單。</p></li>
 </ol></div>
@@ -182,7 +182,7 @@ nav a[aria-current],nav a[aria-current]:hover{background:none;color:var(--btn);b
 <details><summary>密碼打對了，還是登不進去</summary><div>最常見的是 API 還沒開通，先問你的統一期貨營業員。再來檢查這台電腦有沒有裝憑證、有沒有過期。登入畫面按「自我檢查」，會列出少了什麼。<a href="#m-password">看處理步驟</a></div></details>
 <details><summary>Windows 跳出「已保護您的電腦」</summary><div>先確認檔案是從這個網頁下載的。確認後按「其他資訊」，再按「仍要執行」。防毒軟體擋下來時，不要關掉防毒，先用 LINE 問歐大。</div></details>
 <details><summary>這台電腦找不到憑證</summary><div>還沒有憑證，在登入畫面按「統一憑證e總管」。手上有憑證檔的（檔名像「PSC_身分證號_到期日.pfx」），按「匯入憑證」選那個檔，再打憑證密碼。</div></details>
-<details><summary>登入出現「查無資料」</summary><div>「登入帳號」要填統一給你的 API 帳號，填身分證號會查不到。不知道帳號，問你的統一期貨營業員。</div></details>
+<details><summary>登入出現「查無資料」</summary><div>「登入帳號」要填你的統一期貨帳號，共 11 碼（範例：80001234567），填身分證號會查不到。不知道帳號，問你的統一期貨營業員。</div></details>
 <details><summary>電腦可以關機嗎？</summary><div>程式裝在你的電腦上。關機、睡眠或關掉程式，策略就停了，手上的部位還在。</div></details>
 <details><summary>帳號、密碼會傳給別人嗎？</summary><div>下單機從你的電腦直接連到統一期貨。勾了「記住帳號密碼」，會加密存在你自己的電腦。你按「一鍵報錯」時，會把紀錄檔傳給工程師，裡面不含密碼。</div></details>
 <details><summary>可以一邊用程式，一邊用手機下單嗎？</summary><div>可以。手機下的單，在程式裡會顯示「外部」。要注意的是，兩支程式不要同時對同一個帳號自動下單，會重複送單。<a href="#m-external">看說明</a></div></details>
